@@ -62,7 +62,7 @@ export default function Layout({ user, onLogout, children }) {
           </div>
           <div className="leading-tight">
             <h1 className="font-display font-extrabold text-mtn-blue text-base tracking-tight">SmartMoney</h1>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-mtn-blue/70">AI Coach</p>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-mtn-blue/80">AI Coach</p>
           </div>
         </div>
         <div className="flex items-center gap-1">
