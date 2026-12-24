@@ -167,7 +167,7 @@ export default function Chat() {
                   ))}
                 </div>
               )}
-              <p className="text-[10px] text-slate-400 mt-1 px-1" aria-hidden="true">
+              <p className="text-[10px] text-slate-500 mt-1 px-1" aria-hidden="true">
                 {msg.time?.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
               </p>
             </div>
@@ -221,7 +221,7 @@ export default function Chat() {
           placeholder={t('chat.placeholder')}
           disabled={loading}
           aria-label={t('chat.placeholder')}
-          className="flex-1 px-4 py-2.5 rounded-2xl border border-slate-200 bg-white focus:ring-4 focus:ring-mtn-blue/10 focus:border-mtn-blue outline-none text-sm disabled:opacity-50 transition placeholder:text-slate-400"
+          className="flex-1 px-4 py-2.5 rounded-2xl border border-slate-200 bg-white focus:ring-4 focus:ring-mtn-blue/10 focus:border-mtn-blue outline-none text-sm disabled:opacity-50 transition placeholder:text-slate-500"
         />
         <button
           onClick={() => sendMessage()}
