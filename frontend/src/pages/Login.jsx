@@ -53,7 +53,7 @@ export default function Login({ onLogin }) {
             </div>
             <div className="leading-tight">
               <p className="font-display font-extrabold text-mtn-blue text-lg tracking-tight">SmartMoney</p>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-mtn-blue/60">AI Coach</p>
+              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-mtn-blue/80">AI Coach</p>
             </div>
           </div>
           <LanguageSwitcher />
@@ -81,7 +81,7 @@ export default function Login({ onLogin }) {
               <h2 className="font-display text-xl font-bold text-mtn-dark">
                 {isRegister ? t('auth.create_account') : t('auth.welcome_back')}
               </h2>
-              <div className="text-[10px] font-semibold uppercase tracking-widest text-mtn-blue/60">
+              <div className="text-[10px] font-semibold uppercase tracking-widest text-mtn-blue/80">
                 {isRegister ? 'Step 1 of 1' : 'Sign in'}
               </div>
             </div>
@@ -155,7 +155,7 @@ export default function Login({ onLogin }) {
 
               <div className="mt-3 flex items-center gap-3" aria-hidden="true">
                 <span className="flex-1 h-px bg-slate-200" />
-                <span className="text-[10px] uppercase tracking-widest text-slate-400 font-semibold">or continue with Google</span>
+                <span className="text-[10px] uppercase tracking-widest text-slate-500 font-semibold">or continue with Google</span>
                 <span className="flex-1 h-px bg-slate-200" />
               </div>
 
@@ -214,7 +214,7 @@ function Field({ id, label, icon: Icon, type = 'text', value, onChange, placehol
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder={placeholder}
-          className="w-full pl-11 pr-3 py-3 rounded-2xl bg-white border border-slate-200 text-sm text-slate-800 placeholder:text-slate-400 focus:bg-white focus:border-mtn-blue focus:ring-4 focus:ring-mtn-blue/10 outline-none transition"
+          className="w-full pl-11 pr-3 py-3 rounded-2xl bg-white border border-slate-200 text-sm text-slate-800 placeholder:text-slate-500 focus:bg-white focus:border-mtn-blue focus:ring-4 focus:ring-mtn-blue/10 outline-none transition"
           {...rest}
         />
       </div>
