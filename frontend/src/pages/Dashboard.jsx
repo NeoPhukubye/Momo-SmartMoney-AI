@@ -171,7 +171,7 @@ export default function Dashboard() {
                   <div className="flex justify-between items-center mb-1.5">
                     <span className="text-sm font-medium capitalize text-slate-700">{category.replace('_', ' ')}</span>
                     <span className="text-sm font-semibold text-slate-900">
-                      R{amount.toLocaleString()} <span className="text-slate-400 font-normal">· {pct}%</span>
+                      R{amount.toLocaleString()} <span className="text-slate-500 font-normal">· {pct}%</span>
                     </span>
                   </div>
                   <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden" role="progressbar" aria-valuenow={pct} aria-valuemin="0" aria-valuemax="100" aria-label={`${category}: ${pct}%`}>
