@@ -442,7 +442,7 @@ export default function Wallet() {
                       <p className={`font-display font-bold ${positive ? 'text-emerald-700' : 'text-slate-900'}`}>
                         {positive ? '+' : '-'}R{txn.amount.toLocaleString()}
                       </p>
-                      {txn.reference && <p className="text-[10px] text-slate-400 font-mono">{txn.reference.slice(0, 8)}</p>}
+                      {txn.reference && <p className="text-[10px] text-slate-500 font-mono">{txn.reference.slice(0, 8)}</p>}
                     </div>
                   </div>
                 </div>
