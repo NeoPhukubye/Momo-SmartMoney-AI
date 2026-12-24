@@ -20,6 +20,9 @@ MOMO_TARGET_ENV = os.getenv("MOMO_TARGET_ENVIRONMENT", "mtnsouthafrica")
 
 async def get_access_token() -> str:
     """Step 1: Generate Access Token using Basic Auth."""
+    if not (MOMO_SUB_KEY and MOMO_API_USER and MOMO_API_KEY):
+        raise HTTPException(status_code=503, detail="MoMo payments are not configured on this server.")
+
     credentials = f"{MOMO_API_USER}:{MOMO_API_KEY}"
     encoded_creds = base64.b64encode(credentials.encode()).decode()
 
